@@ -13,7 +13,7 @@ Sizes are rough effort estimates: **S** ≈ 1–3 days, **M** ≈ 1–2 weeks, *
 
 | Item | Size | Notes |
 |---|---|---|
-| Align license headers with `LICENSE` | S | `LICENSE` is MPL 2.0, but all ~100 source files still carry a GPL v2+ header. Replace them with the MPL 2.0 Exhibit A notice and add an SPDX identifier (`SPDX-License-Identifier: MPL-2.0`). |
+| ~~Align license headers with `LICENSE`~~ (done) | S | The project is now licensed under Apache 2.0. Every source file carries the Apache 2.0 notice and `SPDX-License-Identifier: Apache-2.0`. `SpringUtilities` (Sun tutorial example) and `DriverShim` keep their original origin notes. |
 | `NOTICE` / `CONTRIBUTING.md` / `CODE_OF_CONDUCT.md` | S | Add a contribution policy (DCO sign-off or CLA) so future relicensing stays possible. |
 | Remove IDE artifacts | S | e.g. `join/join Model.ucls`, the empty `MANIFEST.MF` under `src/main/java`. |
 | Semantic versioning and `CHANGELOG.md` | S | First stable target: `1.0.0`. |

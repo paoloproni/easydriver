@@ -1,0 +1,8 @@
+EasyDriver
+Copyright 2011-2026 Paolo Proni
+
+This product is licensed under the Apache License, Version 2.0.
+
+src/generator/java/org/byteliberi/easydriver/generator/SpringUtilities.java
+is derived from the Java Tutorials examples published by Sun Microsystems
+(now Oracle) under a BSD-style license.
