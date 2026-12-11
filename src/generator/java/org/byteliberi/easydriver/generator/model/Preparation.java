@@ -59,7 +59,6 @@ public class Preparation implements DBParameterAPI {
 		logger.info(destDir);
 		logger.info(driver);
 		logger.info(packageName);
-		logger.info(password);
 		logger.info(userName);
 		
 		URL u = new URL( "jar:file:" + driver + "!/");				
